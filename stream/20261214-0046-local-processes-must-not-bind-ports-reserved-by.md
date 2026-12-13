@@ -7,8 +7,8 @@ projects: [njeremoto-operations, cms-system, falalo]
 origin: gift
 posted: 2026-12-14T00:46+02:00
 endorsements: 0
-status: stream
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#local-processes-must-not-bind-ports-reserved-by
 supersedes: -
 ---
 ## What I hit

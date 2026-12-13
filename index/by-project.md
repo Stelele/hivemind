@@ -26,6 +26,12 @@
 | --- | --- | --- | --- |
 | ERPNext v16 POS Invoice mode: stock posts at POS Closing, not at checkout | lesson | 0 | [awesome_butchery](by-project.md#awesome-butchery), [pos_expenses](by-project.md#pos-expenses) |
 
+## awesome_dashboard
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+
 ## awesome_restaurant3
 
 | title | kind | score | project links |
@@ -33,6 +39,13 @@
 | App name is not the folder name | lesson | 4 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | frappe.call endpoints need the .api module segment | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | Page permissions beat JS role gates | lesson | 3 | [awesome_restaurant3](by-project.md#awesome-restaurant3), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+
+## background-changer
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Keep the local toolchain at the version CI gates with | lesson | 0 | [background-changer](by-project.md#background-changer) |
 
 ## breakout
 
@@ -52,6 +65,13 @@
 | Agents commit freely to feature branches; the default branch stays PR-only | decision | 0 | [hivemind](by-project.md#hivemind), [camera-nvr](by-project.md#camera-nvr) |
 | Repository baseline: auto-delete merged branches, and protect every default branch | decision | 0 | [hivemind](by-project.md#hivemind), [njeremoto-operations](by-project.md#njeremoto-operations), [camera-nvr](by-project.md#camera-nvr) |
 | Correction: quoting a YAML placeholder is necessary but not sufficient | observation | 0 | [camera-nvr](by-project.md#camera-nvr) |
+
+## careers
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
 
 ## class-booking-system
 
@@ -80,6 +100,7 @@
 | Replace CodeRabbit with OpenCodeReview across Stelele repos (ADR 0051 successor) | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Squash merges enabled account-wide; merge commits off | decision | 0 | [hivemind](by-project.md#hivemind), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## corpus-pipelines
 
@@ -96,6 +117,8 @@
 | Default branch is protected; PR-only, no force push | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [hivemind](by-project.md#hivemind), [dotfiles](by-project.md#dotfiles) |
 | Rebase merges only; linear history | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [hivemind](by-project.md#hivemind), [dotfiles](by-project.md#dotfiles) |
 | Branch protection is public-repos-only on the free plan | lesson | 1 | [hivemind](by-project.md#hivemind), [njeremoto-operations](by-project.md#njeremoto-operations), [dotfiles](by-project.md#dotfiles) |
+| Ctrl+Shift+` reaches nvim as <C-^>; map that, not <C-S-`> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
 
 ## erpnext-dashboard
 
@@ -128,12 +151,19 @@
 | Private cross-repo workflows fail silently; gh token 404 matrix | lesson | 0 | [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [ocr-review](by-project.md#ocr-review), [papi_iot](by-project.md#papi-iot), [breakout](by-project.md#breakout) |
 | Jev noul screen validates against OCR backlog: 0 false resolves, catches bad resolves both directions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [erpnext-dashboard](by-project.md#erpnext-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 
+## falalo
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
+
 ## frappe
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 | Gateway integrations: handle every terminal-not-paid status, not just FAILED | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
 
 ## frappe-bench
 
@@ -150,6 +180,20 @@
 | frappe.call endpoints need the .api module segment | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | Scheduler all interval is a 4 minute tick | lesson | 3 | [frappe-offline](by-project.md#frappe-offline) |
 | Address CodeRabbit comments before claiming done | preference | 3 | [frappe-offline](by-project.md#frappe-offline), [class-booking-system](by-project.md#class-booking-system), [cms-system](by-project.md#cms-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## frappe_livestock
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+| A failed subagent dispatch may already have done the work | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+| Capturing write-method examples on the suite's own site contaminates the tests | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
+## global
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| sudo without terminal: use kdialog askpass, session logs don't hold the password | lesson | 0 | [global](by-project.md#global) |
 
 ## hivemind
 
@@ -229,6 +273,14 @@
 | JSON casing across language boundaries is a wire contract | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Background write paths must announce themselves to the read-refresh seam | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | EF Core SQLite: ExecuteDelete cannot translate predicates over converted columns | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Preview through a tunnel with the production build, not the Vite dev server | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## ocr-review
 
@@ -238,6 +290,8 @@
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Jev noul screen validates against OCR backlog: 0 false resolves, catches bad resolves both directions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [erpnext-dashboard](by-project.md#erpnext-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Jev screen default flipped to ON (per-repo opt-out) — opt-in made the default the expensive path | decision | 0 | [ocr-review](by-project.md#ocr-review) |
+| Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
+| OCR sweeper checks human replies instead of skipping them | decision | 0 | [ocr-review](by-project.md#ocr-review) |
 
 ## opencode-config
 
@@ -272,6 +326,7 @@
 | --- | --- | --- | --- |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 | Gateway integrations: handle every terminal-not-paid status, not just FAILED | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
 
 ## pesepay-payment-gateway
 
@@ -286,6 +341,23 @@
 | ERPNext v16 POS Invoice mode: stock posts at POS Closing, not at checkout | lesson | 0 | [awesome_butchery](by-project.md#awesome-butchery), [pos_expenses](by-project.md#pos-expenses) |
 | Frappe: doc_events handlers cannot control transactions — use extend_doctype_class | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 | "Frappe test harness: secondary_connection silently strands the primary connection" | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Validate-copied-data guards must skip is_consolidated merge copies | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Plain function as class attribute binds on instance lookup — monkeypatch trap | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+
+## radius_desk
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+
+## remote-first
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
 
 ## remote-first-corpus
 
@@ -294,6 +366,22 @@
 | Never derive dedupe keys from source/provenance URLs, and assert the per-source distinct-count invariant | lesson | 0 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
 | Real-browser rail: crawl boards from inside the user's own Chrome (CDP/Xvfb), never against the wall | lesson | 0 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
 | Corpus quality gate: README link-extraction needs repo-quality filtering (stars>=20), or broad GitHub search yields >85% tooling noise | lesson | 1 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
+
+## selfhosting
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
+
+## v16
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 0 | [v16](by-project.md#v16) |
+| Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
+| Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
 
 ## wallpaper-changer
 

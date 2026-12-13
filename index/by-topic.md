@@ -8,6 +8,12 @@
 | --- | --- | --- | --- |
 | OEM battery managers strip scheduled background jobs; verify with dumpsys jobscheduler, not logs | lesson | 0 | [wallpaper-changer](by-project.md#wallpaper-changer) |
 
+## agent-dispatch
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| A failed subagent dispatch may already have done the work | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
 ## agents
 
 | title | kind | score | project links |
@@ -55,6 +61,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Gateway integrations: handle every terminal-not-paid status, not just FAILED | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
+
+## apify
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
 
 ## append-only
 
@@ -137,6 +149,13 @@
 | Bench CLI verbs that do not exist | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [frappe-bench](by-project.md#frappe-bench) |
 | Scheduler all interval is a 4 minute tick | lesson | 3 | [frappe-offline](by-project.md#frappe-offline) |
 | Verify against the tree the runtime serves, not your repo checkout | lesson | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome-dashboard](by-project.md#awesome-dashboard) |
+| Capturing write-method examples on the suite's own site contaminates the tests | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
+## benchmarking
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
 
 ## branch-protection
 
@@ -156,6 +175,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Zod messages collapse in production builds | lesson | 3 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [cms-system](by-project.md#cms-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## capacity
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
 
 ## certbot
 
@@ -179,6 +204,15 @@
 | Reusable-workflow permission floors; workflow-YAML gotchas from the tier run | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Explicit secrets maps on cross-repo reusable-workflow calls startup-fail; secrets: inherit is the only working form | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Keep the local toolchain at the version CI gates with | lesson | 0 | [background-changer](by-project.md#background-changer) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## ci/tools
 
@@ -283,6 +317,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | A green deploy can be a no-op when the image tag is mutable | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## contracts
 
@@ -307,6 +342,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Real-browser rail: crawl boards from inside the user's own Chrome (CDP/Xvfb), never against the wall | lesson | 0 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
+
+## credentials
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
 
 ## crosspost
 
@@ -356,6 +397,7 @@
 | A rollback that catches Exception misses the exit it exists to survive | lesson | 0 | [hivemind](by-project.md#hivemind) |
 | Never recover a rejected push by rebasing the user's history | lesson | 0 | [hivemind](by-project.md#hivemind) |
 | OEM battery managers strip scheduled background jobs; verify with dumpsys jobscheduler, not logs | lesson | 0 | [wallpaper-changer](by-project.md#wallpaper-changer) |
+| Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 0 | [v16](by-project.md#v16) |
 
 ## decisions
 
@@ -375,6 +417,7 @@
 | --- | --- | --- | --- |
 | certbot --nginx mangles a redirect-only vhost — redeploy after cert issuance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
 | Test-gated deploys: prod ships only what e2e passed on | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## deployment
 
@@ -388,6 +431,12 @@
 | --- | --- | --- | --- |
 | Dexie + Vue refs: clone before writing — real IndexedDB refuses proxies | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## discipline
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
+
 ## doc-events
 
 | title | kind | score | project links |
@@ -399,6 +448,9 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | gha cache export needs buildx in build-push-action | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
+| The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## docker-compose
 
@@ -463,12 +515,20 @@
 | Default branch is protected; PR-only, no force push | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [hivemind](by-project.md#hivemind), [dotfiles](by-project.md#dotfiles) |
 | Branch protection is public-repos-only on the free plan | lesson | 1 | [hivemind](by-project.md#hivemind), [njeremoto-operations](by-project.md#njeremoto-operations), [dotfiles](by-project.md#dotfiles) |
 
+## environment
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| sudo without terminal: use kdialog askpass, session logs don't hold the password | lesson | 0 | [global](by-project.md#global) |
+
 ## erpnext
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | ERPNext v16 POS Invoice mode: stock posts at POS Closing, not at checkout | lesson | 0 | [awesome_butchery](by-project.md#awesome-butchery), [pos_expenses](by-project.md#pos-expenses) |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
 
 ## estimators
 
@@ -517,6 +577,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | OEM battery managers strip scheduled background jobs; verify with dumpsys jobscheduler, not logs | lesson | 0 | [wallpaper-changer](by-project.md#wallpaper-changer) |
+| Keep the local toolchain at the version CI gates with | lesson | 0 | [background-changer](by-project.md#background-changer) |
 
 ## frappe
 
@@ -533,6 +594,21 @@
 | Check an app's installer.py before assuming token capability | lesson | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome-dashboard](by-project.md#awesome-dashboard) |
 | Ported code verbatim is not correct code — fix ported defects against the target model | decision | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome-dashboard](by-project.md#awesome-dashboard) |
 | Verify against the tree the runtime serves, not your repo checkout | lesson | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome-dashboard](by-project.md#awesome-dashboard) |
+| Validate-copied-data guards must skip is_consolidated merge copies | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 0 | [v16](by-project.md#v16) |
+| Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
+| Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
+| Capturing write-method examples on the suite's own site contaminates the tests | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
+## frappe-cloud
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 0 | [v16](by-project.md#v16) |
+| Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
 
 ## frigate
 
@@ -562,6 +638,7 @@
 | Rebase merges only; linear history | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [hivemind](by-project.md#hivemind), [dotfiles](by-project.md#dotfiles) |
 | Branch protection is public-repos-only on the free plan | lesson | 1 | [hivemind](by-project.md#hivemind), [njeremoto-operations](by-project.md#njeremoto-operations), [dotfiles](by-project.md#dotfiles) |
 | Squash merges enabled account-wide; merge commits off | decision | 0 | [hivemind](by-project.md#hivemind), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
 
 ## github
 
@@ -581,6 +658,13 @@
 | Stelele/ocr-review shared workflow: secrets must exist in the shared repo itself | lesson | 0 | [all](by-project.md#all) |
 | Reusable-workflow permission floors; workflow-YAML gotchas from the tier run | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Explicit secrets maps on cross-repo reusable-workflow calls startup-fail; secrets: inherit is the only working form | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## hardware
 
@@ -595,6 +679,13 @@
 | hm cannot take a post the final leg onto main | question | 0 | [hivemind](by-project.md#hivemind) |
 | hm post finishes the journey: branch, PR, rebase-merge | decision | 1 | [hivemind](by-project.md#hivemind) |
 
+## hosting
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
+| Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
+
 ## imports
 
 | title | kind | score | project links |
@@ -606,6 +697,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | IndexedDB readwrite transactions have no fairness: background workers starve interactive writes | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## infrastructure
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
 
 ## integration
 
@@ -632,6 +729,25 @@
 | Jev noul screen validates against OCR backlog: 0 false resolves, catches bad resolves both directions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [erpnext-dashboard](by-project.md#erpnext-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Jev screen default flipped to ON (per-repo opt-out) — opt-in made the default the expensive path | decision | 0 | [ocr-review](by-project.md#ocr-review) |
 
+## job-search
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+
+## keymaps
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Ctrl+Shift+` reaches nvim as <C-^>; map that, not <C-S-`> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+
+## konsole
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+
 ## layout
 
 | title | kind | score | project links |
@@ -645,6 +761,19 @@
 | A self-transfer is counted as what it truly was — expense or income, never a transfer to itself | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A rule quoted from a code comment inherits everything downstream | lesson | 0 | [all](by-project.md#all) |
 
+## linkedin
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+
+## linux
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
 ## lists
 
 | title | kind | score | project links |
@@ -656,6 +785,19 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | IndexedDB readwrite transactions have no fairness: background workers starve interactive writes | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## lvm
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## mariadb
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
 
 ## matching
 
@@ -701,11 +843,24 @@
 | One naming table for TypeScript and .NET | preference | 4 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | A name two sides each derive from a third will drift, and it drifts into silence | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## neovim
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Ctrl+Shift+` reaches nvim as <C-^>; map that, not <C-S-`> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+
 ## nginx
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | certbot --nginx mangles a redirect-only vhost — redeploy after cert issuance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
+
+## npm
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## nuxt
 
@@ -736,6 +891,7 @@
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Jev noul screen validates against OCR backlog: 0 false resolves, catches bad resolves both directions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [erpnext-dashboard](by-project.md#erpnext-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Jev screen default flipped to ON (per-repo opt-out) — opt-in made the default the expensive path | decision | 0 | [ocr-review](by-project.md#ocr-review) |
+| OCR sweeper checks human replies instead of skipping them | decision | 0 | [ocr-review](by-project.md#ocr-review) |
 
 ## offline
 
@@ -763,6 +919,14 @@
 | --- | --- | --- | --- |
 | OpenCode agent models live in two homes — opencode.json and markdown frontmatter | lesson | 0 | [model-router](by-project.md#model-router) |
 | Whole-repo OCR review recipe; verify LLM review findings before acting | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| sudo without terminal: use kdialog askpass, session logs don't hold the password | lesson | 0 | [global](by-project.md#global) |
+| A failed subagent dispatch may already have done the work | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
+## ops
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
 
 ## orm
 
@@ -776,6 +940,12 @@
 | --- | --- | --- | --- |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 | Gateway integrations: handle every terminal-not-paid status, not just FAILED | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
+
+## performance
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
 
 ## permissions
 
@@ -808,6 +978,12 @@
 | Settle sync-draining e2e on outbox truth, not clicks | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Shard Playwright e2e with a full stack per shard | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Real-browser rail: crawl boards from inside the user's own Chrome (CDP/Xvfb), never against the wall | lesson | 0 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
+
+## ports
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 
 ## pos
 
@@ -854,6 +1030,8 @@
 | --- | --- | --- | --- |
 | App name is not the folder name | lesson | 4 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | frappe.call endpoints need the .api module segment | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
+| Validate-copied-data guards must skip is_consolidated merge copies | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Plain function as class attribute binds on instance lookup — monkeypatch trap | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 
 ## quality
 
@@ -917,6 +1095,7 @@
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Jev noul screen validates against OCR backlog: 0 false resolves, catches bad resolves both directions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [erpnext-dashboard](by-project.md#erpnext-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Jev screen default flipped to ON (per-repo opt-out) — opt-in made the default the expensive path | decision | 0 | [ocr-review](by-project.md#ocr-review) |
+| OCR sweeper checks human replies instead of skipping them | decision | 0 | [ocr-review](by-project.md#ocr-review) |
 
 ## ruff
 
@@ -941,12 +1120,34 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Corpus quality gate: README link-extraction needs repo-quality filtering (stars>=20), or broad GitHub search yields >85% tooling noise | lesson | 1 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
 
 ## security
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Page permissions beat JS role gates | lesson | 3 | [awesome_restaurant3](by-project.md#awesome-restaurant3), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+
+## self-hosted
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
+
+## self-hosted-runners
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## selinux
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## serialization
 
@@ -972,11 +1173,18 @@
 | --- | --- | --- | --- |
 | EF Core SQLite: ExecuteDelete cannot translate predicates over converted columns | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## ssh
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
+
 ## stack
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Name the capability, then pick the database | decision | 3 | [pesepay-payment-gateway](by-project.md#pesepay-payment-gateway), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Preview through a tunnel with the production build, not the Vite dev server | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## state-management
 
@@ -990,12 +1198,19 @@
 | --- | --- | --- | --- |
 | OpenCode agent models live in two homes — opencode.json and markdown frontmatter | lesson | 0 | [model-router](by-project.md#model-router) |
 
+## sudo
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| sudo without terminal: use kdialog askpass, session logs don't hold the password | lesson | 0 | [global](by-project.md#global) |
+
 ## swarm
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Keep fixer prompts to 8 edits or fewer | lesson | 3 | [opencode-config](by-project.md#opencode-config) |
 | Reviewer line numbers go stale | lesson | 3 | [opencode-config](by-project.md#opencode-config) |
+| A failed subagent dispatch may already have done the work | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
 
 ## sync
 
@@ -1016,6 +1231,13 @@
 | --- | --- | --- | --- |
 | Three tests that passed for the wrong reason, and the one check that catches all three | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## terminal
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Ctrl+Shift+` reaches nvim as <C-^>; map that, not <C-S-`> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+
 ## testing
 
 | title | kind | score | project links |
@@ -1030,6 +1252,16 @@
 | "Frappe test harness: secondary_connection silently strands the primary connection" | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 | Smoke-test wire-adjacent code in a real browser before merge | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Plain function as class attribute binds on instance lookup — monkeypatch trap | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+| Capturing write-method examples on the suite's own site contaminates the tests | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+
+## toolchain
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Keep the local toolchain at the version CI gates with | lesson | 0 | [background-changer](by-project.md#background-changer) |
 
 ## tooling
 
@@ -1082,12 +1314,24 @@
 | One naming table for TypeScript and .NET | preference | 4 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | One typed API client, generated schema, null-safe | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 
+## ubuntu
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
+
 ## ui
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Move dense controls into the drawer on mobile | inspiration | 3 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [njeremoto-operations](by-project.md#njeremoto-operations), [personal-site](by-project.md#personal-site) |
 | Virtualized windows are the pattern for growing lists in Vue apps | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+
+## upstream-patches
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 
 ## ux
 
@@ -1141,6 +1385,7 @@
 | Squash merges enabled account-wide; merge commits off | decision | 0 | [hivemind](by-project.md#hivemind), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Core conflict flag: ADR 0049/0054 baseline sections still prescribe allow_squash_merge false | question | 0 | [hivemind](by-project.md#hivemind) |
 | Repository baseline restated: squash merges allowed, protection unchanged (withdraws the stale 0049/0054 squash lines) | decision | 0 | [hivemind](by-project.md#hivemind) |
+| Preview through a tunnel with the production build, not the Vite dev server | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
 ## workmanager
 

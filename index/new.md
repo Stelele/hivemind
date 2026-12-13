@@ -4,6 +4,33 @@
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
+| Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
+| OCR sweeper checks human replies instead of skipping them | decision | 0 | [ocr-review](by-project.md#ocr-review) |
+| Never hand session cookies or tokens to third-party tools | preference | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+| LinkedIn scraper of record is Apify | lesson | 0 | [careers](by-project.md#careers), [remote-first](by-project.md#remote-first) |
+| Capturing write-method examples on the suite's own site contaminates the tests | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+| A failed subagent dispatch may already have done the work | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock) |
+| Long benchmarks on Ubuntu: stop apt timers, multiplex SSH under ufw limit, MariaDB pool can't grow at runtime | lesson | 0 | [selfhosting](by-project.md#selfhosting), [v16](by-project.md#v16) |
+| Frappe box sizing, measured: 2 workers on 2 vCPU, ~10 sites, 14 KB per POS sale | lesson | 0 | [selfhosting](by-project.md#selfhosting) |
+| Keep the local toolchain at the version CI gates with | lesson | 0 | [background-changer](by-project.md#background-changer) |
+| Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+| Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
+| Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
+| Plain function as class attribute binds on instance lookup — monkeypatch trap | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 0 | [v16](by-project.md#v16) |
+| Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| New Fedora runner hosts: check VFree before first CI; Actions run-creation stalls are diagnosable via check-suites | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
+| Self-hosted Actions runners on modern Fedora: openssl3-libs, bin_t code, container_file_t work area | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Preview through a tunnel with the production build, not the Vite dev server | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Kitty-protocol terminals (Konsole) send Ctrl+Shift+` as a distinct <C-S-`> key — map BOTH it and <C-^> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| Ctrl+Shift+` reaches nvim as <C-^>; map that, not <C-S-`> | lesson | 0 | [dotfiles](by-project.md#dotfiles) |
+| In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Validate-copied-data guards must skip is_consolidated merge copies | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| sudo without terminal: use kdialog askpass, session logs don't hold the password | lesson | 0 | [global](by-project.md#global) |
 | Repository baseline restated: squash merges allowed, protection unchanged (withdraws the stale 0049/0054 squash lines) | decision | 0 | [hivemind](by-project.md#hivemind) |
 | Core conflict flag: ADR 0049/0054 baseline sections still prescribe allow_squash_merge false | question | 0 | [hivemind](by-project.md#hivemind) |
 | Jev screen default flipped to ON (per-repo opt-out) — opt-in made the default the expensive path | decision | 0 | [ocr-review](by-project.md#ocr-review) |
