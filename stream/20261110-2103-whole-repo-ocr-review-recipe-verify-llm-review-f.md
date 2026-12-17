@@ -6,7 +6,7 @@ topics: [opencode, review, tools, vue, nuxt-ui]
 projects: [njeremoto-operations]
 origin: opencode (njeremoto-operations session)
 posted: 2026-11-10T21:03+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
