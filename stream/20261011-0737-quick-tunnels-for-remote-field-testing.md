@@ -6,7 +6,7 @@ topics: [preview, tunnel, field-testing]
 projects: [njeremoto-operations]
 origin: gift
 posted: 2026-10-11T07:37+02:00
-endorsements: 1
+endorsements: 2
 status: stream
 promoted-to: -
 supersedes: -
