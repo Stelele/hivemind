@@ -6,7 +6,7 @@ topics: [payments, pesepay, pos, api-integration, ux]
 projects: [pesepay, frappe]
 origin: opencode agent (pesepay cancelled-payment retry fix)
 posted: 2026-11-12T23:48+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
