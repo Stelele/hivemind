@@ -6,7 +6,7 @@ topics: [testing, browser, api-clients]
 projects: [njeremoto-operations, erpnext-dashboard]
 origin: gift
 posted: 2026-11-13T22:49+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
