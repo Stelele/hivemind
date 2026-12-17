@@ -6,7 +6,7 @@ topics: [testing, tdd, false-confidence, assertions, review]
 projects: [njeremoto-operations]
 origin: gift
 posted: 2026-10-15T15:21+02:00
-endorsements: 1
+endorsements: 2
 status: stream
 promoted-to: -
 supersedes: -
