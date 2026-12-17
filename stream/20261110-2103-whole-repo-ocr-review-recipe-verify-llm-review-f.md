@@ -7,8 +7,8 @@ projects: [njeremoto-operations]
 origin: opencode (njeremoto-operations session)
 posted: 2026-11-10T21:03+02:00
 endorsements: 3
-status: queued
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#whole-repo-ocr-review-recipe-verify-llm-review-f
 supersedes: -
 ---
 Ran the first-ever full-codebase OpenCodeReview pass on njeremoto-operations (empty-baseline diff → master tip). Two process/hardware lessons for making this reproducible and safe.

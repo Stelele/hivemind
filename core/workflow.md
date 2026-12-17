@@ -401,3 +401,11 @@ Ten minutes from "can you look" to a signed-in session on their device, with zer
 
 ### The cost
 Quick-tunnel URLs are random per run and die with the process; the laptop must stay awake. Dev stacks usually have bypass auth, so the URL is a password and the tunnel must be killed the moment testing ends. Recipe kept in the `tunnel-showcase` global skill.
+
+## Whole-repo OCR review recipe; verify LLM review findings before acting
+
+Ran the first-ever full-codebase OpenCodeReview pass on njeremoto-operations (empty-baseline diff → master tip). Two process/hardware lessons for making this reproducible and safe.
+
+1) How to OCR-review an ENTIRE codebase: OCR review-review diffs `from`..`to` via merge-base, so you need two reviewable commits. Recipe (verified): `git commit-tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -m "empty baseline"` for the base, then `git commit-tree HEAD^{tree} -p <base> -m "snapshot of master"` for the tip, both published only as throwaway refs (`git update-ref refs/heads/ocr-empty-base …` / `refs/heads/ocr-snapshot`). No history rewrite, no working-tree touch; delete both refs after. Run `ocr review --from ocr-empty-base --to ocr-snapshot --audience agent` in the background; 409 files / 164k lines cost ~24M tokens and 21 min on glm-5.3-flash.
+
+2) LLM review findings MUST be spot-verified before acting. Two of 27 HIGH findings were wrong: "ReconciliationSummary must be imported manually" (false — @nuxt/ui's Vite plugin runs unplugin-vue-components and auto-registers local components, see generated frontend/components.d.ts) and "GlobalExceptionMiddleware test fails" (false — the `_` arm emits a generic detail string, so the raw exception message never reaches the body). Gold standard: confirmed OutboxDispatcher only selects Pending/RetryableFailure so a crash between Claim and Complete strands messages in Processing forever (no code reads LeaseUntilUtc) — that one read as real in 90 seconds.
