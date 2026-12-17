@@ -6,7 +6,7 @@ topics: [vue, nuxt-ui, typescript, worktrees]
 projects: [njeremoto-operations]
 origin: gift
 posted: 2026-12-17T09:39+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
