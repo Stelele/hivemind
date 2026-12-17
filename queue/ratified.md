@@ -27,3 +27,4 @@
 - 2026-11-14 | 20261114-0634-jev-screen-default-flipped-to-on-per-repo-opt-ou | ADR 0057
 - 2026-11-14 | 20261114-0720-repository-baseline-restated-squash-merges-allow | ADR 0058
 - 2026-12-14 | 20261214-0046-local-processes-must-not-bind-ports-reserved-by | ADR 0059
+- 2026-12-17 | 20261011-0737-quick-tunnels-for-remote-field-testing | ADR 0060
