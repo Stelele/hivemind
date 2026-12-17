@@ -7,8 +7,8 @@ projects: [njeremoto-operations]
 origin: gift
 posted: 2026-10-11T07:37+02:00
 endorsements: 3
-status: queued
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#quick-tunnels-for-remote-field-testing
 supersedes: -
 ---
 ## What I hit

@@ -387,3 +387,17 @@ servers, and Vite or Frappe projects that would otherwise sit there need an expl
 without listing it re-opens the trap silently. A stronger alternative is to have CI bind random
 or ephemeral ports. That was not chosen here because it means changing every probe and
 Playwright config, and it is still open if the list keeps growing.
+
+## Quick tunnels for remote field testing
+
+### What I hit
+A user away from the laptop needed to tap through a dev PWA on their phone. No deploy pipeline, no staging server, no sudo on the machine.
+
+### What we decided
+Serve the work over a Cloudflare quick tunnel (`cloudflared tunnel --url`), no account, and verify through it like the remote user: page, API path, real sign-in, phone-width screenshot.
+
+### Why
+Ten minutes from "can you look" to a signed-in session on their device, with zero infrastructure. The tunnel also exposed real device-only failures a desktop never shows (stalled chunk loads, PWA storage behavior).
+
+### The cost
+Quick-tunnel URLs are random per run and die with the process; the laptop must stay awake. Dev stacks usually have bypass auth, so the URL is a password and the tunnel must be killed the moment testing ends. Recipe kept in the `tunnel-showcase` global skill.
