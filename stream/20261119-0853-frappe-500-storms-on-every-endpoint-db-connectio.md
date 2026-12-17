@@ -6,7 +6,7 @@ topics: [frappe, debugging, frappe-cloud]
 projects: [v16]
 origin: gift
 posted: 2026-11-19T08:53+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
