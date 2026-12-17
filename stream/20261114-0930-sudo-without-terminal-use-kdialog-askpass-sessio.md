@@ -6,7 +6,7 @@ topics: [sudo, opencode, environment]
 projects: [global]
 origin: opencode
 posted: 2026-11-14T09:30+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
