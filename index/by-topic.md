@@ -710,6 +710,7 @@
 | Never commit to the core frappe or erpnext apps | preference | 0 | [radius_desk](by-project.md#radius-desk), [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [frappe_livestock](by-project.md#frappe-livestock) |
 | Submitting a POS Closing Entry commits by itself: a rollback 'dry run' really closes the till | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | POS Opening Entry period_start_date is a Datetime: compare it with getdate() | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## frappe-cloud
 
@@ -761,6 +762,7 @@
 | OCR findings also sit in its summary comment, not only inline: read both | lesson | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [njeremoto-operations](by-project.md#njeremoto-operations), [ocr-review](by-project.md#ocr-review) |
 | Watch a PR by polling it yourself; do not hand the owner a /steward command | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A stacked PR conflicts once its parent is squash-merged: replay only its own commits | lesson | 0 | [ocr-review](by-project.md#ocr-review), [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## github-actions
 
@@ -1119,6 +1121,7 @@
 | Query-encode callback URLs: Pesepay silently never calls one with a raw space | lesson | 0 | [pesepay](by-project.md#pesepay), [PesePay](by-project.md#pesepay), [hotspot-cafe-config](by-project.md#hotspot-cafe-config) |
 | A commit mid-request releases every row lock: look for hidden commits in helpers | lesson | 0 | [radius_desk](by-project.md#radius-desk), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Pesepay: trust the live API over its docs for limits and fields | lesson | 0 | [pesepay](by-project.md#pesepay), [PesePay](by-project.md#pesepay), [hotspot-cafe-config](by-project.md#hotspot-cafe-config) |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## performance
 
@@ -1143,6 +1146,7 @@
 | --- | --- | --- | --- |
 | Gateway integrations: handle every terminal-not-paid status, not just FAILED | lesson | 1 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 | Pesepay: trust the live API over its docs for limits and fields | lesson | 0 | [pesepay](by-project.md#pesepay), [PesePay](by-project.md#pesepay), [hotspot-cafe-config](by-project.md#hotspot-cafe-config) |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## pinia
 
@@ -1198,6 +1202,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | pkill -f kills the shell that runs it: kill by PID or bracket the pattern | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [frappe-selfhosting](by-project.md#frappe-selfhosting), [hotspot-cafe-config](by-project.md#hotspot-cafe-config), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+
+## project-management
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## prompting
 
@@ -1321,6 +1331,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Scheduler all interval is a 4 minute tick | lesson | 3 | [frappe-offline](by-project.md#frappe-offline) |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## schema
 
@@ -1666,6 +1677,7 @@
 | Preview through a tunnel with the production build, not the Vite dev server | lesson | 2 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Never commit to the core frappe or erpnext apps | preference | 0 | [radius_desk](by-project.md#radius-desk), [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [frappe_livestock](by-project.md#frappe-livestock) |
 | Watch a PR by polling it yourself; do not hand the owner a /steward command | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## workmanager
 

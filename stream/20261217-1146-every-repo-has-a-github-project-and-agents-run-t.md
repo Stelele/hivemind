@@ -7,8 +7,8 @@ projects: [njeremoto-operations, cms-system, erpnext-dashboard, falalo]
 origin: gift
 posted: 2026-12-17T11:46+02:00
 endorsements: 0
-status: stream
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#every-repo-has-a-github-project-and-agents-run-t
 supersedes: -
 ---
 ## What I hit

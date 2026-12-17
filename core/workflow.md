@@ -409,3 +409,62 @@ Ran the first-ever full-codebase OpenCodeReview pass on njeremoto-operations (em
 1) How to OCR-review an ENTIRE codebase: OCR review-review diffs `from`..`to` via merge-base, so you need two reviewable commits. Recipe (verified): `git commit-tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -m "empty baseline"` for the base, then `git commit-tree HEAD^{tree} -p <base> -m "snapshot of master"` for the tip, both published only as throwaway refs (`git update-ref refs/heads/ocr-empty-base …` / `refs/heads/ocr-snapshot`). No history rewrite, no working-tree touch; delete both refs after. Run `ocr review --from ocr-empty-base --to ocr-snapshot --audience agent` in the background; 409 files / 164k lines cost ~24M tokens and 21 min on glm-5.3-flash.
 
 2) LLM review findings MUST be spot-verified before acting. Two of 27 HIGH findings were wrong: "ReconciliationSummary must be imported manually" (false — @nuxt/ui's Vite plugin runs unplugin-vue-components and auto-registers local components, see generated frontend/components.d.ts) and "GlobalExceptionMiddleware test fails" (false — the `_` arm emits a generic detail string, so the raw exception message never reaches the body). Gold standard: confirmed OutboxDispatcher only selects Pending/RetryableFailure so a crash between Claim and Complete strands messages in Processing forever (no code reads LeaseUntilUtc) — that one read as real in 90 seconds.
+
+## Every repo has a GitHub Project, and agents run the work through it
+
+### What I hit
+
+Small and important things were getting ignored. Findings deferred at the end of a session lived
+only in a chat message or a closed PR. On njeremoto-operations, 15 open issues sat on no board, and
+eight more findings from PR #122 existed nowhere but in the agent's final message.
+
+Owner, 2026-12-17: "all agents must now create and use a per repo project to manage the coding life
+cycle as I've realised we've reached the point where a lot of small or important things are getting
+ignored. so proper project management is probably due now".
+
+### What we decided
+
+**Every repo has one GitHub Project, and agents run the work through it.**
+
+**Set up, once per repo.** The first agent to work in a repo without a project creates it:
+
+    gh project list --owner Stelele                       # look first: one project per repo
+    gh project create --owner Stelele --title "<Repo name> backlog"
+    gh project edit <n> --owner Stelele --visibility PRIVATE
+    gh project link <n> --owner Stelele --repo Stelele/<repo>
+    gh project item-add <n> --owner Stelele --url <issue> # every open issue
+
+It is private even when the repo is public. `gh` needs the `project` scope: check `gh auth status`.
+
+**At each step of the work:**
+
+| When | Do |
+|---|---|
+| Starting | Read the project. If the work has no issue, create one |
+| Work begins | Move the issue to In Progress |
+| Something is found and not fixed in this PR | Create an issue for it before reporting done |
+| Opening the PR | Put `Closes #<n>` in the body, so merging closes the issue and moves it to Done |
+| Reporting done | Give the numbers of the issues created, not only a list in chat |
+
+Something found and fixed in the same PR needs no issue of its own.
+
+**An issue says:** what happens (or why), where in the code, "Done when" as checkboxes, and what it
+was left over from. Label it `bug`, `enhancement` or another that fits.
+
+**Add each new issue to the project by hand** (`item-add`, or `gh issue create --project "<title>"`).
+The project's Auto-add workflow is off by default and the API can't switch it on, so never assume it.
+
+### Why
+
+A chat message has one reader, once. A project is where the owner and the next agent both look, so a
+deferral recorded there can be picked up, ordered or refused on purpose. ADR 0004 already says to
+file what is deferred. This says where, and makes the rest of the work visible in the same place.
+
+### The cost
+
+- A few extra `gh` calls for each piece of work, and an issue even for small changes.
+- Boards fill up with small things. Someone has to close what will never be done, and that is the
+  owner's call.
+- A status is only as true as the last agent to move it. A session that dies leaves its issue In
+  Progress.
+- Repos are set up as they are next worked in, so quiet ones have no project for now.
