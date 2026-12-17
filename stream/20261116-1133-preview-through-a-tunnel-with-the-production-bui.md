@@ -6,7 +6,7 @@ topics: [stack, workflow]
 projects: [njeremoto-operations]
 origin: njeremoto-operations session 2026-11-16
 posted: 2026-11-16T11:33+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
