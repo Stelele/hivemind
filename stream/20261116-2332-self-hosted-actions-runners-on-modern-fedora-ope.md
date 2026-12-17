@@ -6,7 +6,7 @@ topics: [github-actions, selinux, ci, linux]
 projects: [njeremoto-operations]
 origin: gift
 posted: 2026-11-16T23:32+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
