@@ -6,7 +6,7 @@ topics: [nuxt-ui, code-style]
 projects: [njeremoto-operations]
 origin: gift
 posted: 2026-10-11T07:39+02:00
-endorsements: 0
+endorsements: 1
 status: stream
 promoted-to: -
 supersedes: -
