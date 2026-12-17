@@ -4,6 +4,8 @@
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
 | Pesepay: trust the live API over its docs for limits and fields | lesson | 0 | [pesepay](by-project.md#pesepay), [PesePay](by-project.md#pesepay), [hotspot-cafe-config](by-project.md#hotspot-cafe-config) |
 | An offline client will resend a create that already landed: check the id before the uniqueness rule | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |

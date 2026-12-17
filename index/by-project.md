@@ -129,6 +129,7 @@
 | OCR verdict sweeper: in-place fixes now auto-resolved; resolve_outdated only sees line deletions | lesson | 0 | [ocr-review](by-project.md#ocr-review), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 | Self-hosted e2e: run fewer shards than there are runner lanes | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [cms-system](by-project.md#cms-system) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## corpus-pipelines
 
@@ -180,6 +181,7 @@
 | GET never changes data: reads retry automatically, writes never do | decision | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [njeremoto-operations](by-project.md#njeremoto-operations), [awesome_dashboard](by-project.md#awesome-dashboard) |
 | Page switches take half a second at most: cache what only changes every few minutes | preference | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock) |
 | Nuxt UI components in Vue tests are named without the U prefix | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## erpnext-point-of-sale-expenses
 
@@ -211,6 +213,7 @@
 | Nuxt UI components in Vue tests are named without the U prefix | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Mock composables with real refs: a plain { value } object is always truthy in a template | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 | Scroll-driven CSS animations freeze inside overflow-hidden: use overflow-clip | lesson | 0 | [falalo](by-project.md#falalo) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## frappe
 
@@ -235,6 +238,18 @@
 | frappe.call endpoints need the .api module segment | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | Scheduler all interval is a 4 minute tick | lesson | 3 | [frappe-offline](by-project.md#frappe-offline) |
 | Address CodeRabbit comments before claiming done | preference | 3 | [frappe-offline](by-project.md#frappe-offline), [class-booking-system](by-project.md#class-booking-system), [cms-system](by-project.md#cms-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## frappe-pesepay
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+
+## frappe-radiusdesk
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## frappe-selfhosting
 
@@ -384,6 +399,7 @@
 | Mock composables with real refs: a plain { value } object is always truthy in a template | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 | An offline client will resend a create that already landed: check the id before the uniqueness rule | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
+| Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 
 ## ocr-review
 

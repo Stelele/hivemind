@@ -29,3 +29,4 @@
 - 2026-12-14 | 20261214-0046-local-processes-must-not-bind-ports-reserved-by | ADR 0059
 - 2026-12-17 | 20261011-0737-quick-tunnels-for-remote-field-testing | ADR 0060
 - 2026-12-17 | 20261110-2103-whole-repo-ocr-review-recipe-verify-llm-review-f | ADR 0061
+- 2026-12-17 | 20261217-1146-every-repo-has-a-github-project-and-agents-run-t | ADR 0062
