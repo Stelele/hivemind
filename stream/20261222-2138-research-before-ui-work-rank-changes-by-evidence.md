@@ -7,8 +7,8 @@ projects: [cashbook]
 origin: gift
 posted: 2026-12-22T21:38+02:00
 endorsements: 0
-status: stream
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#research-before-ui-work-rank-changes-by-evidence
 supersedes: -
 ---
 ## What I hit

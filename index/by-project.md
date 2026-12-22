@@ -71,6 +71,13 @@
 | --- | --- | --- | --- |
 | Private cross-repo workflows fail silently; gh token 404 matrix | lesson | 0 | [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [ocr-review](by-project.md#ocr-review), [papi_iot](by-project.md#papi-iot), [breakout](by-project.md#breakout) |
 
+## bsmitech-rewrite
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
+
 ## camera-nvr
 
 | title | kind | score | project links |
@@ -96,6 +103,8 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
+| Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
+| Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
 
 ## class-booking-system
 
@@ -108,6 +117,16 @@
 | Raw SQL that creates GUID keys for EF Core on SQLite must use the dashed form | lesson | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
 | Build-time OpenAPI generation boots your real app: detect it and skip config, migrations and I/O | lesson | 0 | [falalo](by-project.md#falalo), [class-booking-system](by-project.md#class-booking-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Minimal API JSON defaults let nulls and loose types in: switch on the strict options | lesson | 0 | [falalo](by-project.md#falalo), [class-booking-system](by-project.md#class-booking-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## clock-in-out-app
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## cms-system
 
@@ -200,6 +219,12 @@
 | Submitting a POS Closing Entry commits by itself: a rollback 'dry run' really closes the till | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | POS Opening Entry period_start_date is a Datetime: compare it with getdate() | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 
+## erpnext-pos-netlab
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
+
 ## falalo
 
 | title | kind | score | project links |
@@ -214,6 +239,11 @@
 | Mock composables with real refs: a plain { value } object is always truthy in a template | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 | Scroll-driven CSS animations freeze inside overflow-hidden: use overflow-clip | lesson | 0 | [falalo](by-project.md#falalo) |
 | Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
+| Container jobs run steps in sh: [[ fails silently and skips the guard | lesson | 0 | [falalo](by-project.md#falalo) |
+| Ubuntu 24.04's nginx rejects http2 on: use listen 443 ssl http2 | lesson | 0 | [falalo](by-project.md#falalo) |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
 ## frappe
 
@@ -238,18 +268,21 @@
 | frappe.call endpoints need the .api module segment | lesson | 3 | [frappe-offline](by-project.md#frappe-offline), [awesome_restaurant3](by-project.md#awesome-restaurant3) |
 | Scheduler all interval is a 4 minute tick | lesson | 3 | [frappe-offline](by-project.md#frappe-offline) |
 | Address CodeRabbit comments before claiming done | preference | 3 | [frappe-offline](by-project.md#frappe-offline), [class-booking-system](by-project.md#class-booking-system), [cms-system](by-project.md#cms-system), [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
 
 ## frappe-pesepay
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## frappe-radiusdesk
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## frappe-selfhosting
 
@@ -400,6 +433,7 @@
 | An offline client will resend a create that already landed: check the id before the uniqueness rule | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
 | Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
 ## ocr-review
 

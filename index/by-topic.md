@@ -40,6 +40,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | OEM battery managers strip scheduled background jobs; verify with dumpsys jobscheduler, not logs | lesson | 0 | [wallpaper-changer](by-project.md#wallpaper-changer) |
+| Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
 
 ## animation
 
@@ -242,6 +243,9 @@
 | Self-hosted e2e: run fewer shards than there are runner lanes | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [cms-system](by-project.md#cms-system) |
 | Self-hosted runners keep half-installed tools: check that the tool runs, not that it is listed | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 | Watch a PR by polling it yourself; do not hand the owner a /steward command | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Container jobs run steps in sh: [[ fails silently and skips the guard | lesson | 0 | [falalo](by-project.md#falalo) |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
 ## ci/tools
 
@@ -270,6 +274,8 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | rclone sync against a rolling source erases the archive | lesson | 0 | [camera-nvr](by-project.md#camera-nvr), [njeremoto-operations](by-project.md#njeremoto-operations) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## cloudflared
 
@@ -364,6 +370,7 @@
 | --- | --- | --- | --- |
 | A green deploy can be a no-op when the image tag is mutable | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Container jobs run steps in sh: [[ fails silently and skips the guard | lesson | 0 | [falalo](by-project.md#falalo) |
 
 ## contracts
 
@@ -435,6 +442,12 @@
 | Never derive dedupe keys from source/provenance URLs, and assert the per-source distinct-count invariant | lesson | 0 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
 | Corpus quality gate: README link-extraction needs repo-quality filtering (stars>=20), or broad GitHub search yields >85% tooling noise | lesson | 1 | [remote-first-corpus](by-project.md#remote-first-corpus), [corpus-pipelines](by-project.md#corpus-pipelines) |
 
+## data-import
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+
 ## database
 
 | title | kind | score | project links |
@@ -459,6 +472,7 @@
 | Frappe 500 storms on every endpoint = DB connection cap, repro recipe | lesson | 1 | [v16](by-project.md#v16) |
 | bench execute hides your function's real error behind a NameError | lesson | 0 | [frappe_livestock](by-project.md#frappe-livestock), [frappe-selfhosting](by-project.md#frappe-selfhosting) |
 | System Console runs SQL twice, the second time read-only: the 'maintenance mode' error is misleading | lesson | 0 | [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [frappe-selfhosting](by-project.md#frappe-selfhosting) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## decisions
 
@@ -486,12 +500,15 @@
 | Test-gated deploys: prod ships only what e2e passed on | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | In containerized jobs: paths from GITHUB_WORKSPACE, tools from the image — never host-shaped expansions | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | nginx gzip_types needs text/javascript too: check the JS bundle, not the page | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Ubuntu 24.04's nginx rejects http2 on: use listen 443 ssl http2 | lesson | 0 | [falalo](by-project.md#falalo) |
 
 ## deployment
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | A green deploy can be a no-op when the image tag is mutable | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## dexie
 
@@ -499,11 +516,24 @@
 | --- | --- | --- | --- |
 | Dexie + Vue refs: clone before writing — real IndexedDB refuses proxies | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## digitalocean
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
+
 ## discipline
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Never probe Actions health by pushing to a default branch | lesson | 0 | [ocr-review](by-project.md#ocr-review) |
+
+## dns
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
 
 ## doc-events
 
@@ -519,6 +549,8 @@
 | The Actions runner always pulls job container images — local tags never work | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Self-hosted container jobs need --user host-uid or host jobs choke on root-owned files | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## docker-compose
 
@@ -529,6 +561,12 @@
 | env_file plus environment duplicates every default in compose | lesson | 0 | [camera-nvr](by-project.md#camera-nvr) |
 | Unquoted {VAR} in YAML is a flow mapping, not a placeholder | lesson | 0 | [camera-nvr](by-project.md#camera-nvr) |
 | Correction: quoting a YAML placeholder is necessary but not sufficient | observation | 0 | [camera-nvr](by-project.md#camera-nvr) |
+
+## domain
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## domain-modeling
 
@@ -576,6 +614,12 @@
 | Shard Playwright e2e with a full stack per shard | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Self-hosted e2e: run fewer shards than there are runner lanes | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [cms-system](by-project.md#cms-system) |
 
+## education
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+
 ## ef-core
 
 | title | kind | score | project links |
@@ -614,6 +658,7 @@
 | Never commit to the core frappe or erpnext apps | preference | 0 | [radius_desk](by-project.md#radius-desk), [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [frappe_livestock](by-project.md#frappe-livestock) |
 | Submitting a POS Closing Entry commits by itself: a rollback 'dry run' really closes the till | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | POS Opening Entry period_start_date is a Datetime: compare it with getdate() | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
 
 ## error-handling
 
@@ -632,6 +677,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Background write paths must announce themselves to the read-refresh seam | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+
+## excel
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## extend-doctype-class
 
@@ -711,6 +762,8 @@
 | Submitting a POS Closing Entry commits by itself: a rollback 'dry run' really closes the till | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | POS Opening Entry period_start_date is a Datetime: compare it with getdate() | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
 
 ## frappe-cloud
 
@@ -781,6 +834,8 @@
 | uid-1000 CI jobs need their own npm cache when root jobs share _github_home | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Local processes must not bind ports reserved by self-hosted CI jobs | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [falalo](by-project.md#falalo) |
 | CI for a Frappe app: pin bench init --frappe-branch to the ERPNext version | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [radius_desk](by-project.md#radius-desk), [pesepay](by-project.md#pesepay) |
+| Container jobs run steps in sh: [[ fails silently and skips the guard | lesson | 0 | [falalo](by-project.md#falalo) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
 ## gunicorn
 
@@ -807,6 +862,7 @@
 | --- | --- | --- | --- |
 | Host ZW Frappe clients in JHB/CT region — measured latency table | lesson | 0 | [v16](by-project.md#v16) |
 | Virtarix JHB: 3c/6GB/50GB at .50/mo — beats Vultr for ZW Frappe hosting | lesson | 0 | [v16](by-project.md#v16) |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## http
 
@@ -1016,12 +1072,20 @@
 | --- | --- | --- | --- |
 | Self-hosted runners keep half-installed tools: check that the tool runs, not that it is listed | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
+## networking
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
+
 ## nginx
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | certbot --nginx mangles a redirect-only vhost — redeploy after cert issuance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
 | nginx gzip_types needs text/javascript too: check the JS bundle, not the page | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Ubuntu 24.04's nginx rejects http2 on: use listen 443 ssl http2 | lesson | 0 | [falalo](by-project.md#falalo) |
+| Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## npm
 
@@ -1034,6 +1098,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Move dense controls into the drawer on mobile | inspiration | 3 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [njeremoto-operations](by-project.md#njeremoto-operations), [personal-site](by-project.md#personal-site) |
+| Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## nuxt-ui
 
@@ -1070,6 +1135,7 @@
 | IndexedDB readwrite transactions have no fairness: background workers starve interactive writes | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | Background Sync: re-offer the registration, honour lastChance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A device mirror outlives the server database it synced from | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
 
 ## offline-first
 
@@ -1122,6 +1188,13 @@
 | A commit mid-request releases every row lock: look for hidden commits in helpers | lesson | 0 | [radius_desk](by-project.md#radius-desk), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
 | Pesepay: trust the live API over its docs for limits and fields | lesson | 0 | [pesepay](by-project.md#pesepay), [PesePay](by-project.md#pesepay), [hotspot-cafe-config](by-project.md#hotspot-cafe-config) |
 | Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+
+## pdf
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
 
 ## performance
 
@@ -1132,6 +1205,7 @@
 | Frappe Cloud runs out of workers and request time before DB connections: cap lock waits per request | lesson | 0 | [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses), [radius_desk](by-project.md#radius-desk), [awesome_dashboard](by-project.md#awesome-dashboard) |
 | Page switches take half a second at most: cache what only changes every few minutes | preference | 0 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock) |
 | Scroll-driven CSS animations freeze inside overflow-hidden: use overflow-clip | lesson | 0 | [falalo](by-project.md#falalo) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 
 ## permissions
 
@@ -1197,6 +1271,12 @@
 | --- | --- | --- | --- |
 | Quick tunnels for remote field testing | lesson | 3 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 
+## process
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+
 ## processes
 
 | title | kind | score | project links |
@@ -1226,6 +1306,9 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | certbot --nginx mangles a redirect-only vhost — redeploy after cert issuance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [class-booking-system](by-project.md#class-booking-system) |
+| Ubuntu 24.04's nginx rejects http2 on: use listen 443 ssl http2 | lesson | 0 | [falalo](by-project.md#falalo) |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
 
 ## pwa
 
@@ -1233,6 +1316,7 @@
 | --- | --- | --- | --- |
 | Background Sync: re-offer the registration, honour lastChance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
 | A device mirror outlives the server database it synced from | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## pwas
 
@@ -1292,6 +1376,12 @@
 | Check the artifact a run produces, not the liveness of the process | lesson | 0 | [camera-nvr](by-project.md#camera-nvr) |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
 
+## research
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+
 ## retries
 
 | title | kind | score | project links |
@@ -1326,6 +1416,12 @@
 | --- | --- | --- | --- |
 | Frappe: company-scoped gateway accounts, hook timing, test isolation, ruff target-version | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe](by-project.md#frappe) |
 
+## runners
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
+
 ## scheduler
 
 | title | kind | score | project links |
@@ -1352,6 +1448,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Do not print secrets through a masking filter: print only the key names | lesson | 0 | [pesepay](by-project.md#pesepay), [frappe_livestock](by-project.md#frappe-livestock) |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
 
 ## security
 
@@ -1399,6 +1496,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Background Sync: re-offer the registration, honour lastChance | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## shell
 
@@ -1413,6 +1511,12 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | A name two sides each derive from a third will drift, and it drifts into silence | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## spa
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## sqlite
 
@@ -1513,6 +1617,7 @@
 | Nuxt UI components in Vue tests are named without the U prefix | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Mock composables with real refs: a plain { value } object is always truthy in a template | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
 | Submitting a POS Closing Entry commits by itself: a rollback 'dry run' really closes the till | lesson | 0 | [awesome_dashboard](by-project.md#awesome-dashboard), [frappe_livestock](by-project.md#frappe-livestock), [erpnext-point-of-sale-expenses](by-project.md#erpnext-point-of-sale-expenses) |
+| Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
 
 ## toolchain
 
@@ -1542,6 +1647,7 @@
 | --- | --- | --- | --- |
 | Frappe: doc_events handlers cannot control transactions — use extend_doctype_class | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 | "Frappe test harness: secondary_connection silently strands the primary connection" | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 
 ## transfers
 
@@ -1591,6 +1697,7 @@
 | --- | --- | --- | --- |
 | Move dense controls into the drawer on mobile | inspiration | 3 | [erpnext-dashboard](by-project.md#erpnext-dashboard), [njeremoto-operations](by-project.md#njeremoto-operations), [personal-site](by-project.md#personal-site) |
 | Virtualized windows are the pattern for growing lists in Vue apps | preference | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
+| Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
 
 ## upstream-patches
 
@@ -1698,6 +1805,12 @@
 | Unquoted {VAR} in YAML is a flow mapping, not a placeholder | lesson | 0 | [camera-nvr](by-project.md#camera-nvr) |
 | Correction: quoting a YAML placeholder is necessary but not sufficient | observation | 0 | [camera-nvr](by-project.md#camera-nvr) |
 | Reusable-workflow permission floors; workflow-YAML gotchas from the tier run | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations) |
+
+## zimbabwe
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 
 ## zod
 
