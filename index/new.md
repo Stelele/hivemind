@@ -4,6 +4,7 @@
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 | Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
 | Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 | Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |

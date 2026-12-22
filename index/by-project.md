@@ -105,6 +105,7 @@
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
 | Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
 | Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## class-booking-system
 
@@ -127,6 +128,7 @@
 | Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 | Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
 | Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## cms-system
 
@@ -331,6 +333,7 @@
 | Squash merges enabled account-wide; merge commits off | decision | 0 | [hivemind](by-project.md#hivemind), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard) |
 | Core conflict flag: ADR 0049/0054 baseline sections still prescribe allow_squash_merge false | question | 0 | [hivemind](by-project.md#hivemind) |
 | Repository baseline restated: squash merges allowed, protection unchanged (withdraws the stale 0049/0054 squash lines) | decision | 0 | [hivemind](by-project.md#hivemind) |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## hotspot-cafe-config
 
@@ -505,6 +508,12 @@
 | Temporary upstream fixes: mixin + characterization test as the removal signal | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 | Plain function as class attribute binds on instance lookup — monkeypatch trap | lesson | 0 | [pos_expenses](by-project.md#pos-expenses) |
 | Frappe IntegrationTestCase.secondary_connection leaves frappe.local.db on the secondary | lesson | 0 | [frappe](by-project.md#frappe), [pos_expenses](by-project.md#pos-expenses), [awesome_dashboard](by-project.md#awesome-dashboard), [awesome_restaurant3](by-project.md#awesome-restaurant3), [radius_desk](by-project.md#radius-desk), [frappe_livestock](by-project.md#frappe-livestock), [pesepay](by-project.md#pesepay) |
+
+## pos_outbox
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## radius_desk
 

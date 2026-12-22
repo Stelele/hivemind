@@ -7,8 +7,8 @@ projects: [cashbook, pos_outbox, clock-in-out-app, hivemind]
 origin: gift
 posted: 2026-12-22T21:46+02:00
 endorsements: 0
-status: stream
-promoted-to: -
+status: promoted
+promoted-to: core/workflow.md#research-before-building-study-the-problem-then
 supersedes: -
 ---
 ## What I hit

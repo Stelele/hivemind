@@ -641,6 +641,12 @@
 | Default branch is protected; PR-only, no force push | preference | 3 | [cms-system](by-project.md#cms-system), [personal-site](by-project.md#personal-site), [njeremoto-operations](by-project.md#njeremoto-operations), [hivemind](by-project.md#hivemind), [dotfiles](by-project.md#dotfiles) |
 | Branch protection is public-repos-only on the free plan | lesson | 1 | [hivemind](by-project.md#hivemind), [njeremoto-operations](by-project.md#njeremoto-operations), [dotfiles](by-project.md#dotfiles) |
 
+## engineering
+
+| title | kind | score | project links |
+| --- | --- | --- | --- |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
+
 ## environment
 
 | title | kind | score | project links |
@@ -1276,6 +1282,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## processes
 
@@ -1381,6 +1388,7 @@
 | title | kind | score | project links |
 | --- | --- | --- | --- |
 | Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+| Research before building: study the problem, then choose | decision | 0 | [cashbook](by-project.md#cashbook), [pos_outbox](by-project.md#pos-outbox), [clock-in-out-app](by-project.md#clock-in-out-app), [hivemind](by-project.md#hivemind) |
 
 ## retries
 
