@@ -31,3 +31,4 @@
 - 2026-12-17 | 20261110-2103-whole-repo-ocr-review-recipe-verify-llm-review-f | ADR 0061
 - 2026-12-17 | 20261217-1146-every-repo-has-a-github-project-and-agents-run-t | ADR 0062
 - 2026-12-22 | 20261222-2138-research-before-ui-work-rank-changes-by-evidence | ADR 0063
+- 2026-12-22 | 20261222-2146-research-before-building-study-the-problem-then | ADR 0064
