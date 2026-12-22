@@ -4,6 +4,20 @@
 
 | title | kind | score | project links |
 | --- | --- | --- | --- |
+| Research before UI work: rank changes by evidence, not taste | decision | 0 | [cashbook](by-project.md#cashbook) |
+| Excel import templates: format code columns as text | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Zimbabwe EC numbers are national Employment Codes - don't assume 5 digits | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Nuxt static SPA behind nginx: don't put $uri/ in try_files | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| A deployed PWA looks stale: check the built container before debugging the deploy | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Free pilot hosting: always-on laptop + named Cloudflare tunnel | lesson | 0 | [clock-in-out-app](by-project.md#clock-in-out-app) |
+| Self-hosted GitHub runners: check the power profile before blaming hardware | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [falalo](by-project.md#falalo) |
+| App Platform + Cloudflare: apex CNAME, DNS-only, DNSSEC off | lesson | 0 | [falalo](by-project.md#falalo), [bsmitech-rewrite](by-project.md#bsmitech-rewrite) |
+| Pulumi project secrets live in Pulumi ESC, not GitHub secrets | decision | 0 | [bsmitech-rewrite](by-project.md#bsmitech-rewrite), [falalo](by-project.md#falalo) |
+| Frappe treats a dropped connection (status 0) on save/submit as success | lesson | 0 | [frappe-offline](by-project.md#frappe-offline), [erpnext-pos-netlab](by-project.md#erpnext-pos-netlab) |
+| Android PDF: font features can silently drop digits from the text layer | lesson | 0 | [cashbook](by-project.md#cashbook) |
+| Commit an external side effect's result before doing anything else | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
+| Ubuntu 24.04's nginx rejects http2 on: use listen 443 ssl http2 | lesson | 0 | [falalo](by-project.md#falalo) |
+| Container jobs run steps in sh: [[ fails silently and skips the guard | lesson | 0 | [falalo](by-project.md#falalo) |
 | Every repo has a GitHub Project, and agents run the work through it | decision | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cms-system](by-project.md#cms-system), [erpnext-dashboard](by-project.md#erpnext-dashboard), [falalo](by-project.md#falalo) |
 | Carry every final payment status through to the business document | lesson | 0 | [frappe-radiusdesk](by-project.md#frappe-radiusdesk), [frappe-pesepay](by-project.md#frappe-pesepay) |
 | A transfer is one fact, and moving the balance is not the same question as counting as income | lesson | 0 | [njeremoto-operations](by-project.md#njeremoto-operations), [cashbook](by-project.md#cashbook) |
